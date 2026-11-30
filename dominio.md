@@ -17,7 +17,7 @@ atención en los gastos hormiga y las diferencias mensuales que tenga el usuario
         Los gastos fijos se ingresan una vez y se pueden editar, agregar, quitar en el transcurso del tiempo
 
 - Gastos variables: comida, locomoción, salidas, etc.
-- Gastos anuales: Patentes, permnisos de circulación, seguros, etc
+- Gastos anuales: Patentes, permisos de circulación, seguros, etc
         Se ingresan una vez y pueden ser editados agregados o quitados en el transcurso del tiempo
 - Gastos hormiga: café, antojos, delivery.
 
